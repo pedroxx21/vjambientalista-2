@@ -1,0 +1,5 @@
+Notas técnicas breves:
+- Breakpoints definidos em styles.css (xs, sm, md, lg, xl)
+- Grid: sistema 12 colunas com classes utilitárias (.col-1 ... .col-12)
+- Menu: funcionalidade JS mínima para o botão hambúrguer e dropdown.
+- Formulário na página de contato (index.html) possui validação visual usando :invalid e classes JS.
